@@ -26,6 +26,8 @@ Una herramienta web sencilla para convertir enlaces en códigos QR descargables,
 
 **[Abrir QR Generator](https://goyoaga.github.io/qr-generator/)**
 
+Accede directamente desde tu navegador, sin registro, descarga ni instalación de la aplicación.
+
 ## ⚙️ Funcionalidades
 
 | Función | Descripción |
@@ -52,30 +54,6 @@ La aplicación usa React 18, ReactDOM, Babel Standalone, Tailwind CSS y Lucide m
 
 > [!NOTE]
 > Los QR contienen directamente el texto introducido, no un enlace dinámico administrado por la herramienta. La aplicación no verifica que la URL de destino esté disponible. Comprueba siempre el resultado, especialmente antes de imprimirlo.
-
-## 🧰 Ejecutarlo en local
-
-```bash
-git clone https://github.com/goyoaga/qr-generator.git
-cd qr-generator
-python -m http.server 8080
-```
-
-Abre [http://localhost:8080](http://localhost:8080) en tu navegador. No es necesario instalar paquetes ni ejecutar un proceso de compilación; se requiere acceso a los CDN.
-
-## 📦 Estructura del repositorio
-
-```text
-qr-generator/
-├── index.html          # Interfaz y lógica de generación
-├── .github/
-│   └── FUNDING.yml    # Apoyo mediante Ko-fi
-├── .gitignore
-├── README.md
-└── LICENSE
-```
-
-Aplicación estática preparada para GitHub Pages.
 
 ## 🤝 Sugerencias y mejoras
 
